@@ -1,4 +1,8 @@
 const projects=[
+["Embedded","B.Sc. graduation project · 2022–2023","CropIt · Smart farming","Excellent-grade graduation project combining AI, embedded systems, IoT and satellite technology. Designed and developed embedded hardware using ESP32-CAM and environmental, soil, NPK and pH sensors.","ESP32-CAM|IoT|Arduino|SolidWorks"],
+["Embedded","ITI graduation project · 2022","Smart Home","Simulated an ATmega32 smart home with keypad, LCD, temperature and light sensors, servo motor and password authentication. Used DIO, ADC, timers and UART.","ATmega32|Proteus|Embedded C"],
+["Web","Project · 2025","PHP Native","Lightweight custom PHP MVC-style application built manually with Composer autoloading.","PHP|MVC|Composer","https://github.com/MD2001/PHP-native"],
+
 ["AI","Pilot research","LLM quantization benchmark","Controlled comparison of FP16, INT8 and NF4 on Qwen2.5-0.5B-Instruct. Includes a 600-case pilot and a separate 21-prompt hardware comparison.","PyTorch|Transformers|bitsandbytes"],
 ["AI","Ongoing research","Hybrid compression framework","Proposed systematic comparison of quantization, pruning, low-rank methods and distillation across scales and languages.","LLMs|Evaluation|Pareto analysis"],
 ["AI","Experiment","Neural network compression","CNN experiments using pruning, sparse representation, retraining and centroid-based quantization on CIFAR-10.","TensorFlow|NumPy|CIFAR-10"],
